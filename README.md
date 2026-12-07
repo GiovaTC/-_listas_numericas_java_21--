@@ -3,6 +3,7 @@ ListasNuméricas - Java 21:
 
 <img width="1254" height="1254" alt="image" src="https://github.com/user-attachments/assets/20b30280-bb2f-453b-b83c-097ff1d9c3f2" />   
 
+<img width="1275" height="1079" alt="image" src="https://github.com/user-attachments/assets/fc1f546a-69e5-4a81-897e-74077ed6a3a0" />    
 ```
 
 Programa de consola desarrollado en Java 21 para crear e imprimir
