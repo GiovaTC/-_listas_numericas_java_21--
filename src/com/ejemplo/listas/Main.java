@@ -62,6 +62,33 @@ public class Main {
         // IMPRESION DE LAS TRES LISTAS
         // =====================================
 
-        
+        System.out.println("==================================");
+        System.out.println("       PROGRAMA DE LISTAS JAVA");
+        System.out.println("==================================");
+
+        System.out.println("\n1. LISTA DE NUMEROS ENTEROS");
+        System.out.println("----------------------------------");
+        for (Integer numero : listaEnteros)
+        {
+            System.out.println(numero);
+        }
+
+        System.out.println("\n2. LISTA DE NUMEROS DECIMALES (FLOAT)");
+        System.out.println("----------------------------------");
+        for (Float numero : listaDecimales)
+        {
+            System.out.println(numero);
+        }
+
+        System.out.println("\n3. LISTA DE NUMEROS DOBLES (DOUBLE)");
+        System.out.println("----------------------------------");
+        for (Double numero : listaDobles)
+        {
+            System.out.println(numero);
+        }
+
+        System.out.println("\n==================================");
+        System.out.println("       FIN DEL PROGRAMA");
+        System.out.println("==================================");    
     }
 }
