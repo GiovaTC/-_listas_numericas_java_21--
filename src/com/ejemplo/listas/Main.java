@@ -38,6 +38,30 @@ public class Main {
         listaDecimales.add(7.5f);
         listaDecimales.add(8.5f);
         listaDecimales.add(9.5f);
-        listaDecimales.add(10.5f);  
+        listaDecimales.add(10.5f);
+
+
+        // =====================================
+        // 3. LISTA DE 10 NUMEROS DOUBLE
+        // =====================================
+
+        List<Double> listaDobles = new ArrayList<>();
+
+        listaDobles.add(1.123456);
+        listaDobles.add(2.234567);
+        listaDobles.add(3.345678);
+        listaDobles.add(4.456789);
+        listaDobles.add(5.567891);
+        listaDobles.add(6.678912);
+        listaDobles.add(7.789123);
+        listaDobles.add(8.891234);
+        listaDobles.add(9.912345);
+        listaDobles.add(10.123456);
+
+        // =====================================
+        // IMPRESION DE LAS TRES LISTAS
+        // =====================================
+
+        
     }
 }
