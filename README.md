@@ -27,22 +27,22 @@ ListasNumericas/
 │           └── com/
 │               └── ejemplo/
 │                   └── listas/
-│                       └── main.java.com.ejemplo.listas.Main.java
+│                       └── com.ejemplo.listas.Main.java
 ├── README.md
 └── .gitignore
 
 Si creas el proyecto como una aplicación Java sencilla en IntelliJ
 IDEA, puedes crear el paquete com.ejemplo.listas dentro de src y
-agregar allí main.java.com.ejemplo.listas.Main.java.
+agregar allí com.ejemplo.listas.Main.java.
 
 3. Código completo
-Archivo: src/main/java/com/ejemplo/listas/main.java.com.ejemplo.listas.Main.java
+Archivo: src/main/java/com/ejemplo/listas/com.ejemplo.listas.Main.java
 package com.ejemplo.listas;
 
 import java.util.ArrayList;
 import java.util.List;
 
-public class main.java.com.ejemplo.listas.Main {
+public class com.ejemplo.listas.Main {
 
     public static void main(String[] args) {
 
@@ -138,10 +138,10 @@ public class main.java.com.ejemplo.listas.Main {
   3. Escribe ListasNumericas como nombre del proyecto.
   4. Selecciona Java y configura el JDK 21.
   5. Crea el paquete com.ejemplo.listas.
-  6. Dentro del paquete, crea la clase main.java.com.ejemplo.listas.Main.
+  6. Dentro del paquete, crea la clase com.ejemplo.listas.Main.
   7. Copia el código completo de la sección anterior.
-  8. Haz clic derecho sobre main.java.com.ejemplo.listas.Main.java y selecciona Run
-     'main.java.com.ejemplo.listas.Main.main()'.
+  8. Haz clic derecho sobre com.ejemplo.listas.Main.java y selecciona Run
+     'com.ejemplo.listas.Main.main()'.
 
 5. Resultado esperado en consola
 ==================================

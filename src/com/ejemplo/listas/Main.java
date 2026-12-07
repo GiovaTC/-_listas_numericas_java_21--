@@ -1,4 +1,4 @@
-package main.java.com.ejemplo.listas;
+package com.ejemplo.listas;
 
 //TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
